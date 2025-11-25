@@ -1,0 +1,9 @@
+.clock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00FFFF;
+    font-size: 25vw;
+    
+    
+}

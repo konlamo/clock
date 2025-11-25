@@ -1,4 +1,5 @@
 from datetime import datetime, time, tzinfo
+import time
 import tkinter as tk
 
 
@@ -18,9 +19,11 @@ def getTime():
     
 
 def timeLoop():
-    getTime()
+    print(getTime())
+    time.sleep(1)
+    timeLoop()
 
 
 
 
-window = tk.Tk()
+#window = tk.Tk()
