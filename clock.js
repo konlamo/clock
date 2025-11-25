@@ -23,6 +23,6 @@ function timeLoop() {
     setTimeout(timeLoop, 1000) // delays the recursive call by 1000ms, a.k.a. 1 second.
 }
 
-timeLoop() // call the timeloop. To end, end the program
+timeLoop(); // call the timeloop. To end, end the program
 
 

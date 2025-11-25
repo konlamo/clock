@@ -1,9 +1,20 @@
+@font-face {
+    font-family: digitalFont;
+    src: url('fonts/digital-7.mono.ttf');
+}
+
 .clock {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display:inline-block;
+    margin-left: 5%;
+    margin-right: 5%;
+    transform:scale(1,2);
     color: #00FFFF;
     font-size: 25vw;
-    
-    
+    font-stretch: condensed;
+    font-family: 'digitalFont'
 }
+
+    /*-webkit-transform:scale(1,2); /* Safari and Chrome */
+    /*-moz-transform:scale(1,2); /* Firefox */
+    /*-ms-transform:scale(1,2); /* IE 9 */
+    /*-o-transform:scale(1,2); /* Opera */
