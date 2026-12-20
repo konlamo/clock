@@ -23,7 +23,7 @@ for b in chromium chromium-browser google-chrome google-chrome-stable microsoft-
     exec "\$b" --kiosk --no-first-run --noerrdialogs --disable-infobars --disable-session-crashed-bubble --disable-translate "\$URL"
   fi
 done
-command -v firefox >/dev/null && exec firefox --kiosk "\$URL"
+for b in firefox firefox-esr; do command -v "\$b" >/dev/null && exec "\$b" --kiosk "\$URL"; done
 echo "No supported browser found (install chromium or firefox)." >&2
 SCRIPT
 chmod +x "$LAUNCHER"
