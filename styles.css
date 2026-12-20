@@ -1,19 +1,29 @@
 @font-face {
     font-family: digitalFont;
-    src: url('fonts/digital-7.mono.ttf');
+    src: url('fonts/digital-7.mono.ttf') format('truetype');
+    font-display: block;
 }
 
-.clock {
-    display:inline-block;
-    margin-left: 5%;
-    margin-right: 5%;
-    transform:scale(1,2);
-    color: #00FFFF;
-    font-size: 25vw;
-    font-family: 'digitalFont'
+:root {
+    /* Clock colors. Kept the same as the original version. */
+    --clock-color: #00FFFF;
+    --background-color: #000000;
 }
 
-    /*-webkit-transform:scale(1,2); /* Safari and Chrome */
-    /*-moz-transform:scale(1,2); /* Firefox */
-    /*-ms-transform:scale(1,2); /* IE 9 */
-    /*-o-transform:scale(1,2); /* Opera */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--background-color);
+    cursor: none; /* hide the mouse pointer on the clock screen */
+}
+
+#clock {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
