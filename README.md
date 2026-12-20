@@ -4,13 +4,16 @@ V3 runs in the web browser, instead of a runnable python file with tkinter.
 
 ## How it looks
 - Cyan digits (`#00FFFF`) on a black background. Change them in `styles.css` (`--clock-color`, `--background-color`).
-- Font: digital-7-mono, which looks like a digital clock. It is monospace, so the digits never move around.
+- The digits are drawn as 7-segment bars, like an LED clock, instead of using a font. Every bar has the same
+  thickness, so the digits can be made very tall (up to 5x taller than wide) without the horizontal bars
+  getting thicker than the vertical ones, which is what happened when the digital-7 font was stretched.
+- Every digit has the same width (monospace), so the time never moves around.
 - The time is drawn on a canvas and fills the whole screen. It stays centered on any screen size or shape.
-  The digits are stretched vertically (up to 3x) so they can be read from far away.
+  Bar thickness, spacing and maximum stretch can be changed at the top of `clock.js`.
 - The mouse pointer is hidden, and the clock tries to keep the screen awake.
 - Click anywhere to go full screen when it is opened by hand.
 
-Future fonts can be added in the fonts folder, and can be used by changing `@font-face` in `styles.css`.
+The old digital-7-mono font is still in the fonts folder but is no longer used.
 
 ## Start the clock automatically when the PC boots
 Run the installer for the PC's operating system **once**, from inside this folder:

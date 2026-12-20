@@ -1,9 +1,3 @@
-@font-face {
-    font-family: digitalFont;
-    src: url('fonts/digital-7.mono.ttf') format('truetype');
-    font-display: block;
-}
-
 :root {
     /* Clock colors. Kept the same as the original version. */
     --clock-color: #00FFFF;
