@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-       <link rel="stylesheet" href="styles.css">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Clock</title>
+        <link rel="stylesheet" href="styles.css">
     </head>
-    <body style="background-color:black;" onclick="goFullscreen()">
-        <div class="clock">
-        <p id="time"> </p>
-        </div>
-        <script src="clock.js"> </script>
+    <body>
+        <!-- The time is drawn on this canvas, stretched to fill the whole screen. -->
+        <canvas id="clock" aria-label="Current time" role="img"></canvas>
+        <script src="clock.js"></script>
     </body>
 </html>
