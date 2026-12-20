@@ -6,10 +6,10 @@
 // vertical ones. The time fills as much of the screen as possible, centered.
 
 const MARGIN = 0.04;          // empty border around the time, as a fraction of the screen (4%)
-const THICKNESS = 0.2;        // bar thickness, as a fraction of a digit's width
-const SEGMENT_GAP = 0.25;     // small gap between bars, as a fraction of the bar thickness
-const DIGIT_SPACING = 0.9;    // space between two digits, in bar thicknesses
-const COLON_WIDTH = 4;        // width of the space taken by a colon, in bar thicknesses
+const THICKNESS = 0.3;        // bar thickness, as a fraction of a digit's width
+const SEGMENT_GAP = 0.2;      // small gap between bars, as a fraction of the bar thickness
+const DIGIT_SPACING = 0.6;    // space between two digits, in bar thicknesses
+const COLON_WIDTH = 2.8;        // width of the space taken by a colon, in bar thicknesses
 const MAX_HEIGHT_RATIO = 5;   // a digit is at most 5x taller than wide (like the old stretched font)
 const MIN_HEIGHT_RATIO = 1.6; // on very wide screens, keep digits at least this tall compared to their width
 
