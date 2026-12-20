@@ -5,11 +5,12 @@
 // as tall as the screen without the horizontal bars getting thicker than the
 // vertical ones. The time fills as much of the screen as possible, centered.
 
-const MARGIN = 0.04;          // empty border around the time, as a fraction of the screen (4%)
-const THICKNESS = 0.3;        // bar thickness, as a fraction of a digit's width
-const SEGMENT_GAP = 0.2;      // small gap between bars, as a fraction of the bar thickness
-const DIGIT_SPACING = 0.6;    // space between two digits, in bar thicknesses
-const COLON_WIDTH = 2.8;        // width of the space taken by a colon, in bar thicknesses
+const MARGIN_SIDES = 0.04;    // empty border left and right, as a fraction of the screen width (4%)
+const MARGIN_TOP_BOTTOM = 0.08; // empty border top and bottom, as a fraction of the screen height (8%)
+const THICKNESS = 0.26;       // bar thickness, as a fraction of a digit's width
+const SEGMENT_GAP = 0.23;     // small gap between bars, as a fraction of the bar thickness
+const DIGIT_SPACING = 0.7;    // space between two digits, in bar thicknesses
+const COLON_WIDTH = 3.2;      // width of the space taken by a colon, in bar thicknesses
 const MAX_HEIGHT_RATIO = 5;   // a digit is at most 5x taller than wide (like the old stretched font)
 const MIN_HEIGHT_RATIO = 1.6; // on very wide screens, keep digits at least this tall compared to their width
 
@@ -46,8 +47,8 @@ function computeLayout() {
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
 
-    const availableWidth = width * (1 - 2 * MARGIN);
-    const availableHeight = height * (1 - 2 * MARGIN);
+    const availableWidth = width * (1 - 2 * MARGIN_SIDES);
+    const availableHeight = height * (1 - 2 * MARGIN_TOP_BOTTOM);
 
     // Total width of "88:88:88" measured in digit widths:
     // 6 digits + 3 gaps inside the pairs + 2 colons.
