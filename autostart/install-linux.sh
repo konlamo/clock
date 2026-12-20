@@ -11,6 +11,12 @@ cat > "$LAUNCHER" <<SCRIPT
 sleep 5   # wait for the desktop to be ready
 # Keep the screen on (X11 only; ignored elsewhere).
 command -v xset >/dev/null && { xset s off; xset -dpms; xset s noblank; } 2>/dev/null
+# Keep the screen on in GNOME (Debian's default desktop, also under Wayland).
+if command -v gsettings >/dev/null; then
+  gsettings set org.gnome.desktop.session idle-delay 0 2>/dev/null
+  gsettings set org.gnome.desktop.screensaver lock-enabled false 2>/dev/null
+  gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-type nothing 2>/dev/null
+fi
 URL="file://$DIR/index.html"
 for b in chromium chromium-browser google-chrome google-chrome-stable microsoft-edge; do
   if command -v "\$b" >/dev/null; then
